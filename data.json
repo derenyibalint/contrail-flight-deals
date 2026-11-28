@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T17:38:16.425833Z",
+  "checkedAt": "2026-11-28T23:44:46.083152Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -37,8 +37,8 @@
       "city": "Reykjavik",
       "region": "long_haul",
       "price": 132,
-      "threshold": 134,
-      "baseline": 223,
+      "threshold": 137,
+      "baseline": 229,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-14T06:45:00+01:00",
@@ -69,8 +69,8 @@
       "city": "London",
       "region": "europe",
       "price": 47,
-      "threshold": 61,
-      "baseline": 102,
+      "threshold": 59,
+      "baseline": 99,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-23T05:50:00+01:00",
@@ -99,8 +99,8 @@
       "city": "Paris",
       "region": "europe",
       "price": 49,
-      "threshold": 90,
-      "baseline": 150,
+      "threshold": 91,
+      "baseline": 152,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-22T05:50:00+01:00",
@@ -129,8 +129,8 @@
       "city": "Rome",
       "region": "europe",
       "price": 37,
-      "threshold": 59,
-      "baseline": 99,
+      "threshold": 58,
+      "baseline": 98,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-16T19:35:00+01:00",
@@ -160,7 +160,7 @@
       "region": "europe",
       "price": 31,
       "threshold": 46,
-      "baseline": 76,
+      "baseline": 78,
       "deal": true,
       "nights": 4,
       "departure": "2027-01-21T08:35:00+01:00",
@@ -189,8 +189,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 57,
-      "threshold": 63,
-      "baseline": 105,
+      "threshold": 67,
+      "baseline": 111,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-16T14:00:00+01:00",
@@ -219,8 +219,8 @@
       "city": "Copenhagen",
       "region": "europe",
       "price": 58,
-      "threshold": 64,
-      "baseline": 107,
+      "threshold": 65,
+      "baseline": 109,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-26T06:30:00+01:00",
@@ -250,7 +250,7 @@
       "region": "europe",
       "price": 49,
       "threshold": 69,
-      "baseline": 114,
+      "baseline": 115,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-29T17:30:00+01:00",
@@ -275,17 +275,47 @@
       "deep_link": "https://www.aviasales.com/search/BUD2901STO31011"
     },
     {
-      "code": "BER",
-      "city": "Berlin",
+      "code": "OSL",
+      "city": "Oslo",
       "region": "europe",
-      "price": 46,
+      "price": 75,
       "threshold": 76,
       "baseline": 126,
       "deal": true,
       "nights": 2,
-      "departure": "2027-01-22T05:45:00+01:00",
-      "return": "2027-01-24T12:50:00+01:00",
-      "dates": "Jan 22 - Jan 24",
+      "departure": "2027-02-24T16:50:00+01:00",
+      "return": "2027-02-26T21:40:00+01:00",
+      "dates": "Feb 24 - Feb 26",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "OSL",
+          null
+        ],
+        [
+          "W6",
+          "OSL",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2402OSL26021"
+    },
+    {
+      "code": "BER",
+      "city": "Berlin",
+      "region": "europe",
+      "price": 45,
+      "threshold": 76,
+      "baseline": 127,
+      "deal": true,
+      "nights": 2,
+      "departure": "2027-01-21T05:55:00+01:00",
+      "return": "2027-01-23T22:00:00+01:00",
+      "dates": "Jan 21 - Jan 23",
       "method": "native",
       "seats": null,
       "legs": [
@@ -302,7 +332,7 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2201BER24011"
+      "deep_link": "https://www.aviasales.com/search/BUD2101BER23011"
     },
     {
       "code": "BGO",
