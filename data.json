@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T17:57:40.116265Z",
+  "checkedAt": "2026-11-30T00:26:00.951668Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -99,7 +99,7 @@
       "city": "Paris",
       "region": "europe",
       "price": 49,
-      "threshold": 94,
+      "threshold": 95,
       "baseline": 158,
       "deal": true,
       "nights": 3,
@@ -128,31 +128,31 @@
       "code": "ROM",
       "city": "Rome",
       "region": "europe",
-      "price": 37,
+      "price": 41,
       "threshold": 60,
       "baseline": 100,
       "deal": true,
-      "nights": 2,
-      "departure": "2027-01-16T19:35:00+01:00",
-      "return": "2027-01-18T09:00:00+01:00",
-      "dates": "Jan 16 - Jan 18",
+      "nights": 6,
+      "departure": "2027-01-21T19:00:00+01:00",
+      "return": "2027-01-27T08:35:00+01:00",
+      "dates": "Jan 21 - Jan 27",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "FR",
+          "W6",
           "BUD",
           "ROM",
           null
         ],
         [
-          "FR",
+          "W6",
           "ROM",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1601ROM18011"
+      "deep_link": "https://www.aviasales.com/search/BUD2101ROM27011"
     },
     {
       "code": "MIL",
@@ -189,8 +189,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 57,
-      "threshold": 71,
-      "baseline": 118,
+      "threshold": 73,
+      "baseline": 122,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-16T14:00:00+01:00",
@@ -219,8 +219,8 @@
       "city": "Copenhagen",
       "region": "europe",
       "price": 58,
-      "threshold": 67,
-      "baseline": 111,
+      "threshold": 64,
+      "baseline": 106,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-26T06:30:00+01:00",
@@ -309,8 +309,8 @@
       "city": "Berlin",
       "region": "europe",
       "price": 45,
-      "threshold": 79,
-      "baseline": 132,
+      "threshold": 78,
+      "baseline": 130,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-21T05:55:00+01:00",
@@ -335,12 +335,42 @@
       "deep_link": "https://www.aviasales.com/search/BUD2101BER23011"
     },
     {
+      "code": "IST",
+      "city": "Istanbul",
+      "region": "europe",
+      "price": 82,
+      "threshold": 85,
+      "baseline": 141,
+      "deal": true,
+      "nights": 5,
+      "departure": "2027-02-25T05:00:00+01:00",
+      "return": "2027-03-02T23:10:00+03:00",
+      "dates": "Feb 25 - Mar 2",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "IST",
+          null
+        ],
+        [
+          "W6",
+          "IST",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2502IST02031"
+    },
+    {
       "code": "BGO",
       "city": "Bergen",
       "region": "europe",
       "price": 92,
-      "threshold": 121,
-      "baseline": 202,
+      "threshold": 133,
+      "baseline": 221,
       "deal": true,
       "nights": 4,
       "departure": "2027-01-18T11:50:00+01:00",
