@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T15:01:43.718600Z",
+  "checkedAt": "2026-12-04T22:35:41.563323Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -67,8 +67,8 @@
       "city": "Los Angeles",
       "region": "long_haul",
       "price": 631,
-      "threshold": 982,
-      "baseline": 1636,
+      "threshold": 786,
+      "baseline": 1310,
       "deal": true,
       "nights": 7,
       "departure": "2027-01-22T06:30:00+01:00",
@@ -94,6 +94,36 @@
     }
   ],
   "europe": [
+    {
+      "code": "PAR",
+      "city": "Paris",
+      "region": "europe",
+      "price": 60,
+      "threshold": 73,
+      "baseline": 121,
+      "deal": true,
+      "nights": 2,
+      "departure": "2027-01-15T05:50:00+01:00",
+      "return": "2027-01-17T11:50:00+01:00",
+      "dates": "Jan 15 - Jan 17",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "FR",
+          "BUD",
+          "PAR",
+          null
+        ],
+        [
+          "FR",
+          "PAR",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD1501PAR17011"
+    },
     {
       "code": "ATH",
       "city": "Athens",
@@ -129,8 +159,8 @@
       "city": "Oslo",
       "region": "europe",
       "price": 62,
-      "threshold": 66,
-      "baseline": 110,
+      "threshold": 68,
+      "baseline": 114,
       "deal": true,
       "nights": 2,
       "departure": "2026-12-23T16:50:00+01:00",
