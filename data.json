@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T22:35:41.563323Z",
+  "checkedAt": "2026-12-05T08:00:42.810251Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -7,8 +7,8 @@
       "city": "New York",
       "region": "long_haul",
       "price": 499,
-      "threshold": 597,
-      "baseline": 994,
+      "threshold": 599,
+      "baseline": 998,
       "deal": true,
       "nights": 7,
       "departure": "2027-01-15T05:45:00+01:00",
@@ -67,8 +67,8 @@
       "city": "Los Angeles",
       "region": "long_haul",
       "price": 631,
-      "threshold": 786,
-      "baseline": 1310,
+      "threshold": 767,
+      "baseline": 1279,
       "deal": true,
       "nights": 7,
       "departure": "2027-01-22T06:30:00+01:00",
@@ -95,12 +95,42 @@
   ],
   "europe": [
     {
+      "code": "LON",
+      "city": "London",
+      "region": "europe",
+      "price": 51,
+      "threshold": 52,
+      "baseline": 87,
+      "deal": true,
+      "nights": 3,
+      "departure": "2027-01-23T05:50:00+01:00",
+      "return": "2027-01-26T08:05:00Z",
+      "dates": "Jan 23 - Jan 26",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "FR",
+          "BUD",
+          "LON",
+          null
+        ],
+        [
+          "FR",
+          "LON",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2301LON26011"
+    },
+    {
       "code": "PAR",
       "city": "Paris",
       "region": "europe",
       "price": 60,
-      "threshold": 73,
-      "baseline": 121,
+      "threshold": 71,
+      "baseline": 118,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-15T05:50:00+01:00",
