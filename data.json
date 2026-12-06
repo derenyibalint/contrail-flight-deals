@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T18:09:07.582080Z",
+  "checkedAt": "2026-12-06T00:14:00.659286Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -7,8 +7,8 @@
       "city": "New York",
       "region": "long_haul",
       "price": 499,
-      "threshold": 599,
-      "baseline": 998,
+      "threshold": 587,
+      "baseline": 978,
       "deal": true,
       "nights": 7,
       "departure": "2027-01-15T05:45:00+01:00",
@@ -98,14 +98,14 @@
       "code": "PAR",
       "city": "Paris",
       "region": "europe",
-      "price": 60,
+      "price": 71,
       "threshold": 71,
       "baseline": 118,
       "deal": true,
-      "nights": 2,
-      "departure": "2027-01-15T05:50:00+01:00",
-      "return": "2027-01-17T11:50:00+01:00",
-      "dates": "Jan 15 - Jan 17",
+      "nights": 3,
+      "departure": "2027-01-08T05:50:00+01:00",
+      "return": "2027-01-11T16:45:00+01:00",
+      "dates": "Jan 8 - Jan 11",
       "method": "native",
       "seats": null,
       "legs": [
@@ -122,45 +122,45 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1501PAR17011"
+      "deep_link": "https://www.aviasales.com/search/BUD0801PAR11011"
     },
     {
       "code": "ATH",
       "city": "Athens",
       "region": "europe",
       "price": 70,
-      "threshold": 77,
-      "baseline": 128,
+      "threshold": 78,
+      "baseline": 130,
       "deal": true,
-      "nights": 6,
-      "departure": "2027-01-16T14:00:00+01:00",
-      "return": "2027-01-22T12:45:00+02:00",
-      "dates": "Jan 16 - Jan 22",
+      "nights": 2,
+      "departure": "2027-01-29T05:55:00+01:00",
+      "return": "2027-01-31T09:55:00+02:00",
+      "dates": "Jan 29 - Jan 31",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "FR",
+          "W6",
           "BUD",
           "ATH",
           null
         ],
         [
-          "FR",
+          "W6",
           "ATH",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1601ATH22011"
+      "deep_link": "https://www.aviasales.com/search/BUD2901ATH31011"
     },
     {
       "code": "OSL",
       "city": "Oslo",
       "region": "europe",
       "price": 62,
-      "threshold": 67,
-      "baseline": 112,
+      "threshold": 68,
+      "baseline": 114,
       "deal": true,
       "nights": 2,
       "departure": "2026-12-23T16:50:00+01:00",
