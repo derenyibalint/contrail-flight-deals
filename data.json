@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T13:48:33.345048Z",
+  "checkedAt": "2026-12-08T04:27:54.706261Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -7,8 +7,8 @@
       "city": "New York",
       "region": "long_haul",
       "price": 516,
-      "threshold": 571,
-      "baseline": 951,
+      "threshold": 659,
+      "baseline": 1098,
       "deal": true,
       "nights": 7,
       "departure": "2027-01-15T05:45:00+01:00",
@@ -31,36 +31,6 @@
         ]
       ],
       "deep_link": "https://www.aviasales.com/search/BUD1501NYC22011"
-    },
-    {
-      "code": "LAX",
-      "city": "Los Angeles",
-      "region": "long_haul",
-      "price": 631,
-      "threshold": 826,
-      "baseline": 1376,
-      "deal": true,
-      "nights": 7,
-      "departure": "2027-01-22T06:30:00+01:00",
-      "return": "2027-01-29T21:05:00-08:00",
-      "dates": "Jan 22 - Jan 29",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "KL",
-          "BUD",
-          "LAX",
-          null
-        ],
-        [
-          "KL",
-          "LAX",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2201LAX29011"
     }
   ],
   "europe": [
@@ -69,8 +39,8 @@
       "city": "Paris",
       "region": "europe",
       "price": 71,
-      "threshold": 72,
-      "baseline": 120,
+      "threshold": 75,
+      "baseline": 125,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-08T05:50:00+01:00",
@@ -95,12 +65,42 @@
       "deep_link": "https://www.aviasales.com/search/BUD0801PAR11011"
     },
     {
+      "code": "MIL",
+      "city": "Milan",
+      "region": "europe",
+      "price": 31,
+      "threshold": 31,
+      "baseline": 51,
+      "deal": true,
+      "nights": 4,
+      "departure": "2027-01-21T08:35:00+01:00",
+      "return": "2027-01-25T10:50:00+01:00",
+      "dates": "Jan 21 - Jan 25",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "FR",
+          "BUD",
+          "MIL",
+          null
+        ],
+        [
+          "FR",
+          "MIL",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2101MIL25011"
+    },
+    {
       "code": "ATH",
       "city": "Athens",
       "region": "europe",
       "price": 67,
       "threshold": 77,
-      "baseline": 128,
+      "baseline": 129,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-28T06:00:00+01:00",
@@ -123,6 +123,36 @@
         ]
       ],
       "deep_link": "https://www.aviasales.com/search/BUD2801ATH30011"
+    },
+    {
+      "code": "OSL",
+      "city": "Oslo",
+      "region": "europe",
+      "price": 73,
+      "threshold": 73,
+      "baseline": 122,
+      "deal": true,
+      "nights": 3,
+      "departure": "2027-01-15T18:20:00+01:00",
+      "return": "2027-01-18T20:10:00+01:00",
+      "dates": "Jan 15 - Jan 18",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "OSL",
+          null
+        ],
+        [
+          "W6",
+          "OSL",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD1501OSL18011"
     }
   ]
 }
