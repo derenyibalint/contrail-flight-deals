@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:54:18.586881Z",
+  "checkedAt": "2026-12-09T21:19:34.598758Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -35,34 +35,94 @@
   ],
   "europe": [
     {
-      "code": "ATH",
-      "city": "Athens",
+      "code": "PAR",
+      "city": "Paris",
       "region": "europe",
-      "price": 67,
-      "threshold": 83,
-      "baseline": 139,
+      "price": 49,
+      "threshold": 72,
+      "baseline": 120,
       "deal": true,
       "nights": 2,
-      "departure": "2027-01-28T06:00:00+01:00",
-      "return": "2027-01-30T17:25:00+02:00",
-      "dates": "Jan 28 - Jan 30",
+      "departure": "2027-01-22T05:50:00+01:00",
+      "return": "2027-01-24T11:50:00+01:00",
+      "dates": "Jan 22 - Jan 24",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "W6",
+          "FR",
+          "BUD",
+          "PAR",
+          null
+        ],
+        [
+          "FR",
+          "PAR",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2201PAR24011"
+    },
+    {
+      "code": "ATH",
+      "city": "Athens",
+      "region": "europe",
+      "price": 64,
+      "threshold": 80,
+      "baseline": 133,
+      "deal": true,
+      "nights": 2,
+      "departure": "2027-01-16T14:00:00+01:00",
+      "return": "2027-01-18T18:55:00+02:00",
+      "dates": "Jan 16 - Jan 18",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "FR",
           "BUD",
           "ATH",
           null
         ],
         [
-          "W6",
+          "FR",
           "ATH",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2801ATH30011"
+      "deep_link": "https://www.aviasales.com/search/BUD1601ATH18011"
+    },
+    {
+      "code": "STO",
+      "city": "Stockholm",
+      "region": "europe",
+      "price": 61,
+      "threshold": 62,
+      "baseline": 102,
+      "deal": true,
+      "nights": 2,
+      "departure": "2027-02-26T18:25:00+01:00",
+      "return": "2027-02-28T20:45:00+01:00",
+      "dates": "Feb 26 - Feb 28",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "FR",
+          "BUD",
+          "STO",
+          null
+        ],
+        [
+          "FR",
+          "STO",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2602STO28021"
     }
   ]
 }
