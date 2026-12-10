@@ -1,46 +1,15 @@
 {
-  "checkedAt": "2026-12-09T21:19:34.598758Z",
+  "checkedAt": "2026-12-10T14:34:32.411158Z",
   "monitoringCount": 28,
-  "longHaul": [
-    {
-      "code": "NYC",
-      "city": "New York",
-      "region": "long_haul",
-      "price": 516,
-      "threshold": 558,
-      "baseline": 930,
-      "deal": true,
-      "nights": 7,
-      "departure": "2027-01-15T05:45:00+01:00",
-      "return": "2027-01-22T17:00:00-05:00",
-      "dates": "Jan 15 - Jan 22",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "NYC",
-          null
-        ],
-        [
-          "FR",
-          "NYC",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1501NYC22011"
-    }
-  ],
+  "longHaul": [],
   "europe": [
     {
       "code": "PAR",
       "city": "Paris",
       "region": "europe",
       "price": 49,
-      "threshold": 72,
-      "baseline": 120,
+      "threshold": 73,
+      "baseline": 121,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-22T05:50:00+01:00",
@@ -69,8 +38,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 64,
-      "threshold": 80,
-      "baseline": 133,
+      "threshold": 77,
+      "baseline": 129,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-16T14:00:00+01:00",
@@ -98,25 +67,25 @@
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
-      "price": 61,
-      "threshold": 62,
-      "baseline": 102,
+      "price": 52,
+      "threshold": 58,
+      "baseline": 96,
       "deal": true,
       "nights": 2,
-      "departure": "2027-02-26T18:25:00+01:00",
+      "departure": "2027-02-26T17:30:00+01:00",
       "return": "2027-02-28T20:45:00+01:00",
       "dates": "Feb 26 - Feb 28",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "FR",
+          "W6",
           "BUD",
           "STO",
           null
         ],
         [
-          "FR",
+          "W6",
           "STO",
           "BUD",
           null
