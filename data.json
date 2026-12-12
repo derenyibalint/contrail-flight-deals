@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T02:35:21.287086Z",
+  "checkedAt": "2026-12-12T18:31:14.770031Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
@@ -8,8 +8,8 @@
       "city": "Paris",
       "region": "europe",
       "price": 57,
-      "threshold": 73,
-      "baseline": 121,
+      "threshold": 72,
+      "baseline": 120,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-22T05:50:00+01:00",
@@ -34,58 +34,28 @@
       "deep_link": "https://www.aviasales.com/search/BUD2201PAR24011"
     },
     {
-      "code": "ROM",
-      "city": "Rome",
-      "region": "europe",
-      "price": 39,
-      "threshold": 39,
-      "baseline": 65,
-      "deal": true,
-      "nights": 3,
-      "departure": "2027-01-22T16:45:00+01:00",
-      "return": "2027-01-25T20:15:00+01:00",
-      "dates": "Jan 22 - Jan 25",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W4",
-          "BUD",
-          "ROM",
-          null
-        ],
-        [
-          "W4",
-          "ROM",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2201ROM25011"
-    },
-    {
       "code": "ATH",
       "city": "Athens",
       "region": "europe",
-      "price": 64,
-      "threshold": 77,
-      "baseline": 128,
+      "price": 67,
+      "threshold": 75,
+      "baseline": 126,
       "deal": true,
       "nights": 2,
-      "departure": "2027-01-16T14:00:00+01:00",
-      "return": "2027-01-18T18:55:00+02:00",
+      "departure": "2027-01-16T17:55:00+01:00",
+      "return": "2027-01-18T09:55:00+02:00",
       "dates": "Jan 16 - Jan 18",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "FR",
+          "W6",
           "BUD",
           "ATH",
           null
         ],
         [
-          "FR",
+          "W6",
           "ATH",
           "BUD",
           null
