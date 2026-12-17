@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T10:04:03.771150Z",
+  "checkedAt": "2026-12-17T17:57:10.874750Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
@@ -9,7 +9,7 @@
       "region": "europe",
       "price": 31,
       "threshold": 38,
-      "baseline": 63,
+      "baseline": 64,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-21T19:00:00+01:00",
@@ -34,42 +34,12 @@
       "deep_link": "https://www.aviasales.com/search/BUD2101ROM23011"
     },
     {
-      "code": "MIL",
-      "city": "Milan",
-      "region": "europe",
-      "price": 28,
-      "threshold": 28,
-      "baseline": 46,
-      "deal": true,
-      "nights": 4,
-      "departure": "2027-01-21T08:35:00+01:00",
-      "return": "2027-01-25T10:50:00+01:00",
-      "dates": "Jan 21 - Jan 25",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "MW",
-          "BUD",
-          "MIL",
-          null
-        ],
-        [
-          "MW",
-          "MIL",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2101MIL25011"
-    },
-    {
       "code": "ATH",
       "city": "Athens",
       "region": "europe",
       "price": 51,
-      "threshold": 65,
-      "baseline": 109,
+      "threshold": 66,
+      "baseline": 110,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-16T17:55:00+01:00",
@@ -158,8 +128,8 @@
       "city": "Oslo",
       "region": "europe",
       "price": 53,
-      "threshold": 59,
-      "baseline": 98,
+      "threshold": 61,
+      "baseline": 101,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-15T18:20:00+01:00",
@@ -187,31 +157,31 @@
       "code": "BER",
       "city": "Berlin",
       "region": "europe",
-      "price": 44,
-      "threshold": 46,
-      "baseline": 77,
+      "price": 41,
+      "threshold": 47,
+      "baseline": 78,
       "deal": true,
-      "nights": 5,
-      "departure": "2027-02-22T07:00:00+01:00",
-      "return": "2027-02-27T22:00:00+01:00",
-      "dates": "Feb 22 - Feb 27",
+      "nights": 3,
+      "departure": "2027-01-16T20:05:00+01:00",
+      "return": "2027-01-19T21:05:00+01:00",
+      "dates": "Jan 16 - Jan 19",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "W6",
+          "FR",
           "BUD",
           "BER",
           null
         ],
         [
-          "W6",
+          "FR",
           "BER",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2202BER27021"
+      "deep_link": "https://www.aviasales.com/search/BUD1601BER19011"
     }
   ]
 }
