@@ -1,45 +1,15 @@
 {
-  "checkedAt": "2026-12-18T05:36:17.443554Z",
+  "checkedAt": "2026-12-18T12:59:12.756225Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
-    {
-      "code": "PAR",
-      "city": "Paris",
-      "region": "europe",
-      "price": 58,
-      "threshold": 68,
-      "baseline": 112,
-      "deal": true,
-      "nights": 2,
-      "departure": "2027-02-12T05:50:00+01:00",
-      "return": "2027-02-14T21:10:00+01:00",
-      "dates": "Feb 12 - Feb 14",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "PAR",
-          null
-        ],
-        [
-          "FR",
-          "PAR",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1202PAR14021"
-    },
     {
       "code": "ROM",
       "city": "Rome",
       "region": "europe",
       "price": 31,
-      "threshold": 38,
-      "baseline": 64,
+      "threshold": 36,
+      "baseline": 60,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-21T19:00:00+01:00",
@@ -98,8 +68,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 51,
-      "threshold": 68,
-      "baseline": 114,
+      "threshold": 66,
+      "baseline": 110,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-16T17:55:00+01:00",
@@ -129,7 +99,7 @@
       "region": "europe",
       "price": 47,
       "threshold": 57,
-      "baseline": 94,
+      "baseline": 96,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T18:25:00+01:00",
@@ -158,8 +128,8 @@
       "city": "Oslo",
       "region": "europe",
       "price": 53,
-      "threshold": 61,
-      "baseline": 101,
+      "threshold": 62,
+      "baseline": 103,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-15T18:20:00+01:00",
@@ -187,14 +157,14 @@
       "code": "BER",
       "city": "Berlin",
       "region": "europe",
-      "price": 41,
+      "price": 35,
       "threshold": 47,
       "baseline": 78,
       "deal": true,
-      "nights": 3,
-      "departure": "2027-01-16T20:05:00+01:00",
-      "return": "2027-01-19T21:05:00+01:00",
-      "dates": "Jan 16 - Jan 19",
+      "nights": 2,
+      "departure": "2027-01-14T05:55:00+01:00",
+      "return": "2027-01-16T22:00:00+01:00",
+      "dates": "Jan 14 - Jan 16",
       "method": "native",
       "seats": null,
       "legs": [
@@ -211,7 +181,7 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1601BER19011"
+      "deep_link": "https://www.aviasales.com/search/BUD1401BER16011"
     }
   ]
 }
