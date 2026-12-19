@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T00:39:57.049449Z",
+  "checkedAt": "2026-12-19T09:24:51.287184Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
@@ -98,8 +98,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 51,
-      "threshold": 68,
-      "baseline": 114,
+      "threshold": 72,
+      "baseline": 120,
       "deal": true,
       "nights": 6,
       "departure": "2027-01-30T14:00:00+01:00",
@@ -128,8 +128,8 @@
       "city": "Stockholm",
       "region": "europe",
       "price": 47,
-      "threshold": 59,
-      "baseline": 98,
+      "threshold": 60,
+      "baseline": 100,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T18:25:00+01:00",
