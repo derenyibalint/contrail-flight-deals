@@ -1,38 +1,8 @@
 {
-  "checkedAt": "2026-12-20T05:16:44.623257Z",
+  "checkedAt": "2026-12-20T12:35:50.057975Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
-    {
-      "code": "MAD",
-      "city": "Madrid",
-      "region": "europe",
-      "price": 65,
-      "threshold": 65,
-      "baseline": 108,
-      "deal": true,
-      "nights": 5,
-      "departure": "2027-01-14T08:35:00+01:00",
-      "return": "2027-01-19T20:00:00+01:00",
-      "dates": "Jan 14 - Jan 19",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "MAD",
-          null
-        ],
-        [
-          "FR",
-          "MAD",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1401MAD19011"
-    },
     {
       "code": "ROM",
       "city": "Rome",
@@ -68,8 +38,8 @@
       "city": "Milan",
       "region": "europe",
       "price": 29,
-      "threshold": 30,
-      "baseline": 50,
+      "threshold": 32,
+      "baseline": 52,
       "deal": true,
       "nights": 5,
       "departure": "2027-01-14T08:35:00+01:00",
@@ -98,8 +68,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 51,
-      "threshold": 72,
-      "baseline": 120,
+      "threshold": 70,
+      "baseline": 116,
       "deal": true,
       "nights": 6,
       "departure": "2027-01-30T14:00:00+01:00",
@@ -158,8 +128,8 @@
       "city": "Oslo",
       "region": "europe",
       "price": 62,
-      "threshold": 80,
-      "baseline": 134,
+      "threshold": 103,
+      "baseline": 171,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-15T18:20:00+01:00",
