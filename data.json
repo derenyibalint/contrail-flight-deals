@@ -1,7 +1,38 @@
 {
-  "checkedAt": "2026-12-21T00:28:53.990727Z",
+  "checkedAt": "2026-12-21T10:51:51.236460Z",
   "monitoringCount": 28,
-  "longHaul": [],
+  "longHaul": [
+    {
+      "code": "LAX",
+      "city": "Los Angeles",
+      "region": "long_haul",
+      "price": 626,
+      "threshold": 663,
+      "baseline": 1105,
+      "deal": true,
+      "nights": 9,
+      "departure": "2027-03-18T07:35:00+01:00",
+      "return": "2027-03-27T07:00:00-07:00",
+      "dates": "Mar 18 - Mar 27",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "BA",
+          "BUD",
+          "LAX",
+          null
+        ],
+        [
+          "BA",
+          "LAX",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD1803LAX27031"
+    }
+  ],
   "europe": [
     {
       "code": "ROM",
@@ -34,42 +65,12 @@
       "deep_link": "https://www.aviasales.com/search/BUD2101ROM27011"
     },
     {
-      "code": "MIL",
-      "city": "Milan",
-      "region": "europe",
-      "price": 29,
-      "threshold": 34,
-      "baseline": 56,
-      "deal": true,
-      "nights": 5,
-      "departure": "2027-01-14T08:35:00+01:00",
-      "return": "2027-01-19T22:05:00+01:00",
-      "dates": "Jan 14 - Jan 19",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "MIL",
-          null
-        ],
-        [
-          "FR",
-          "MIL",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1401MIL19011"
-    },
-    {
       "code": "ATH",
       "city": "Athens",
       "region": "europe",
       "price": 51,
-      "threshold": 67,
-      "baseline": 111,
+      "threshold": 71,
+      "baseline": 118,
       "deal": true,
       "nights": 6,
       "departure": "2027-01-30T14:00:00+01:00",
@@ -98,8 +99,8 @@
       "city": "Stockholm",
       "region": "europe",
       "price": 47,
-      "threshold": 60,
-      "baseline": 100,
+      "threshold": 63,
+      "baseline": 104,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T18:25:00+01:00",
