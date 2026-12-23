@@ -1,46 +1,45 @@
 {
-  "checkedAt": "2026-12-23T01:28:12.505306Z",
+  "checkedAt": "2026-12-23T10:24:26.365119Z",
   "monitoringCount": 28,
-  "longHaul": [
+  "longHaul": [],
+  "europe": [
     {
-      "code": "LAX",
-      "city": "Los Angeles",
-      "region": "long_haul",
-      "price": 626,
-      "threshold": 732,
-      "baseline": 1220,
+      "code": "PAR",
+      "city": "Paris",
+      "region": "europe",
+      "price": 66,
+      "threshold": 67,
+      "baseline": 112,
       "deal": true,
-      "nights": 9,
-      "departure": "2027-03-18T07:35:00+01:00",
-      "return": "2027-03-27T07:00:00-07:00",
-      "dates": "Mar 18 - Mar 27",
+      "nights": 5,
+      "departure": "2027-02-22T08:25:00+01:00",
+      "return": "2027-02-27T21:40:00+01:00",
+      "dates": "Feb 22 - Feb 27",
       "method": "native",
       "seats": null,
       "legs": [
         [
-          "BA",
+          "W4",
           "BUD",
-          "LAX",
+          "PAR",
           null
         ],
         [
-          "BA",
-          "LAX",
+          "W4",
+          "PAR",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1803LAX27031"
-    }
-  ],
-  "europe": [
+      "deep_link": "https://www.aviasales.com/search/BUD2202PAR27021"
+    },
     {
       "code": "MAD",
       "city": "Madrid",
       "region": "europe",
       "price": 62,
       "threshold": 64,
-      "baseline": 108,
+      "baseline": 106,
       "deal": true,
       "nights": 4,
       "departure": "2027-02-12T15:45:00+01:00",
@@ -99,8 +98,8 @@
       "city": "Athens",
       "region": "europe",
       "price": 51,
-      "threshold": 63,
-      "baseline": 106,
+      "threshold": 60,
+      "baseline": 100,
       "deal": true,
       "nights": 6,
       "departure": "2027-01-30T14:00:00+01:00",
@@ -125,42 +124,12 @@
       "deep_link": "https://www.aviasales.com/search/BUD3001ATH05021"
     },
     {
-      "code": "STO",
-      "city": "Stockholm",
-      "region": "europe",
-      "price": 47,
-      "threshold": 64,
-      "baseline": 107,
-      "deal": true,
-      "nights": 2,
-      "departure": "2027-02-05T18:25:00+01:00",
-      "return": "2027-02-07T20:45:00+01:00",
-      "dates": "Feb 5 - Feb 7",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "STO",
-          null
-        ],
-        [
-          "FR",
-          "STO",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD0502STO07021"
-    },
-    {
       "code": "OSL",
       "city": "Oslo",
       "region": "europe",
       "price": 63,
-      "threshold": 72,
-      "baseline": 120,
+      "threshold": 77,
+      "baseline": 129,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-25T16:50:00+01:00",
