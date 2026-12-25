@@ -1,15 +1,45 @@
 {
-  "checkedAt": "2026-12-25T01:25:53.715134Z",
+  "checkedAt": "2026-12-25T10:47:17.815251Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
+    {
+      "code": "MAD",
+      "city": "Madrid",
+      "region": "europe",
+      "price": 61,
+      "threshold": 61,
+      "baseline": 102,
+      "deal": true,
+      "nights": 4,
+      "departure": "2027-02-12T15:45:00+01:00",
+      "return": "2027-02-16T20:00:00+01:00",
+      "dates": "Feb 12 - Feb 16",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "MAD",
+          null
+        ],
+        [
+          "W6",
+          "MAD",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
+    },
     {
       "code": "ROM",
       "city": "Rome",
       "region": "europe",
       "price": 39,
-      "threshold": 40,
-      "baseline": 66,
+      "threshold": 39,
+      "baseline": 65,
       "deal": true,
       "nights": 6,
       "departure": "2027-01-21T19:00:00+01:00",
@@ -37,14 +67,14 @@
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
-      "price": 53,
+      "price": 52,
       "threshold": 56,
       "baseline": 94,
       "deal": true,
       "nights": 2,
-      "departure": "2027-02-05T17:30:00+01:00",
-      "return": "2027-02-07T15:40:00+01:00",
-      "dates": "Feb 5 - Feb 7",
+      "departure": "2027-02-26T17:30:00+01:00",
+      "return": "2027-02-28T20:45:00+01:00",
+      "dates": "Feb 26 - Feb 28",
       "method": "native",
       "seats": null,
       "legs": [
@@ -61,15 +91,15 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD0502STO07021"
+      "deep_link": "https://www.aviasales.com/search/BUD2602STO28021"
     },
     {
       "code": "OSL",
       "city": "Oslo",
       "region": "europe",
       "price": 63,
-      "threshold": 67,
-      "baseline": 112,
+      "threshold": 70,
+      "baseline": 116,
       "deal": true,
       "nights": 3,
       "departure": "2027-01-15T18:20:00+01:00",
