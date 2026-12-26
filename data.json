@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T10:17:10.439657Z",
+  "checkedAt": "2026-12-26T17:44:01.458900Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -38,7 +38,7 @@
       "code": "ROM",
       "city": "Rome",
       "region": "europe",
-      "price": 39,
+      "price": 37,
       "threshold": 40,
       "baseline": 66,
       "deal": true,
@@ -69,8 +69,8 @@
       "city": "Stockholm",
       "region": "europe",
       "price": 53,
-      "threshold": 57,
-      "baseline": 95,
+      "threshold": 59,
+      "baseline": 99,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T17:30:00+01:00",
@@ -99,8 +99,8 @@
       "city": "Oslo",
       "region": "europe",
       "price": 63,
-      "threshold": 64,
-      "baseline": 107,
+      "threshold": 63,
+      "baseline": 106,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-25T16:50:00+01:00",
