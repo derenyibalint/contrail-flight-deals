@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T18:49:18.040696Z",
+  "checkedAt": "2026-12-26T01:18:33.732566Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -7,8 +7,8 @@
       "city": "Los Angeles",
       "region": "long_haul",
       "price": 626,
-      "threshold": 826,
-      "baseline": 1376,
+      "threshold": 839,
+      "baseline": 1399,
       "deal": true,
       "nights": 9,
       "departure": "2027-03-18T07:35:00+01:00",
@@ -39,8 +39,8 @@
       "city": "Rome",
       "region": "europe",
       "price": 39,
-      "threshold": 39,
-      "baseline": 64,
+      "threshold": 40,
+      "baseline": 67,
       "deal": true,
       "nights": 6,
       "departure": "2027-01-21T19:00:00+01:00",
@@ -68,14 +68,14 @@
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
-      "price": 52,
+      "price": 53,
       "threshold": 57,
       "baseline": 95,
       "deal": true,
       "nights": 2,
-      "departure": "2027-02-26T17:30:00+01:00",
-      "return": "2027-02-28T20:45:00+01:00",
-      "dates": "Feb 26 - Feb 28",
+      "departure": "2027-02-05T17:30:00+01:00",
+      "return": "2027-02-07T15:40:00+01:00",
+      "dates": "Feb 5 - Feb 7",
       "method": "native",
       "seats": null,
       "legs": [
@@ -92,20 +92,20 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2602STO28021"
+      "deep_link": "https://www.aviasales.com/search/BUD0502STO07021"
     },
     {
       "code": "OSL",
       "city": "Oslo",
       "region": "europe",
       "price": 63,
-      "threshold": 73,
-      "baseline": 121,
+      "threshold": 68,
+      "baseline": 113,
       "deal": true,
-      "nights": 3,
-      "departure": "2027-01-15T18:20:00+01:00",
-      "return": "2027-01-18T20:10:00+01:00",
-      "dates": "Jan 15 - Jan 18",
+      "nights": 2,
+      "departure": "2027-01-25T16:50:00+01:00",
+      "return": "2027-01-27T20:10:00+01:00",
+      "dates": "Jan 25 - Jan 27",
       "method": "native",
       "seats": null,
       "legs": [
@@ -122,15 +122,15 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1501OSL18011"
+      "deep_link": "https://www.aviasales.com/search/BUD2501OSL27011"
     },
     {
       "code": "DUB",
       "city": "Dublin",
       "region": "europe",
       "price": 92,
-      "threshold": 102,
-      "baseline": 170,
+      "threshold": 101,
+      "baseline": 169,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-14T06:00:00+01:00",
