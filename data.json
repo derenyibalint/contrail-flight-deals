@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-12-27T05:58:26.164962Z",
+  "checkedAt": "2026-12-27T13:36:28.344617Z",
   "monitoringCount": 28,
   "longHaul": [
     {
       "code": "LAX",
       "city": "Los Angeles",
       "region": "long_haul",
-      "price": 626,
+      "price": 629,
       "threshold": 839,
       "baseline": 1399,
       "deal": true,
-      "nights": 9,
-      "departure": "2027-03-18T07:35:00+01:00",
-      "return": "2027-03-27T07:00:00-07:00",
-      "dates": "Mar 18 - Mar 27",
+      "nights": 6,
+      "departure": "2027-02-11T07:35:00+01:00",
+      "return": "2027-02-17T18:30:00-08:00",
+      "dates": "Feb 11 - Feb 17",
       "method": "native",
       "seats": null,
       "legs": [
@@ -30,10 +30,40 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1803LAX27031"
+      "deep_link": "https://www.aviasales.com/search/BUD1102LAX17021"
     }
   ],
   "europe": [
+    {
+      "code": "MAD",
+      "city": "Madrid",
+      "region": "europe",
+      "price": 61,
+      "threshold": 61,
+      "baseline": 102,
+      "deal": true,
+      "nights": 4,
+      "departure": "2027-02-12T15:45:00+01:00",
+      "return": "2027-02-16T20:00:00+01:00",
+      "dates": "Feb 12 - Feb 16",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "MAD",
+          null
+        ],
+        [
+          "W6",
+          "MAD",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
+    },
     {
       "code": "ROM",
       "city": "Rome",
@@ -69,7 +99,7 @@
       "city": "Stockholm",
       "region": "europe",
       "price": 53,
-      "threshold": 59,
+      "threshold": 58,
       "baseline": 98,
       "deal": true,
       "nights": 2,
@@ -95,34 +125,34 @@
       "deep_link": "https://www.aviasales.com/search/BUD0502STO07021"
     },
     {
-      "code": "OSL",
-      "city": "Oslo",
+      "code": "BGO",
+      "city": "Bergen",
       "region": "europe",
-      "price": 63,
-      "threshold": 64,
-      "baseline": 106,
+      "price": 130,
+      "threshold": 152,
+      "baseline": 254,
       "deal": true,
-      "nights": 2,
-      "departure": "2027-01-25T16:50:00+01:00",
-      "return": "2027-01-27T20:10:00+01:00",
-      "dates": "Jan 25 - Jan 27",
+      "nights": 3,
+      "departure": "2027-03-26T11:50:00+01:00",
+      "return": "2027-03-29T14:40:00+02:00",
+      "dates": "Mar 26 - Mar 29",
       "method": "native",
       "seats": null,
       "legs": [
         [
           "W6",
           "BUD",
-          "OSL",
+          "BGO",
           null
         ],
         [
           "W6",
-          "OSL",
+          "BGO",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2501OSL27011"
+      "deep_link": "https://www.aviasales.com/search/BUD2603BGO29031"
     }
   ]
 }
