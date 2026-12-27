@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T22:01:07.645311Z",
+  "checkedAt": "2026-12-27T05:58:26.164962Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -123,36 +123,6 @@
         ]
       ],
       "deep_link": "https://www.aviasales.com/search/BUD2501OSL27011"
-    },
-    {
-      "code": "DUB",
-      "city": "Dublin",
-      "region": "europe",
-      "price": 92,
-      "threshold": 101,
-      "baseline": 169,
-      "deal": true,
-      "nights": 2,
-      "departure": "2027-01-14T06:00:00+01:00",
-      "return": "2027-01-16T08:35:00Z",
-      "dates": "Jan 14 - Jan 16",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "DUB",
-          null
-        ],
-        [
-          "W6",
-          "DUB",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1401DUB16011"
     }
   ]
 }
