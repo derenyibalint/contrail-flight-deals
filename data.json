@@ -1,46 +1,15 @@
 {
-  "checkedAt": "2026-12-28T11:50:48.569023Z",
+  "checkedAt": "2026-12-28T22:41:15.176010Z",
   "monitoringCount": 28,
-  "longHaul": [
-    {
-      "code": "LAX",
-      "city": "Los Angeles",
-      "region": "long_haul",
-      "price": 629,
-      "threshold": 830,
-      "baseline": 1384,
-      "deal": true,
-      "nights": 6,
-      "departure": "2027-02-11T07:35:00+01:00",
-      "return": "2027-02-17T18:30:00-08:00",
-      "dates": "Feb 11 - Feb 17",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "BA",
-          "BUD",
-          "LAX",
-          null
-        ],
-        [
-          "BA",
-          "LAX",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1102LAX17021"
-    }
-  ],
+  "longHaul": [],
   "europe": [
     {
       "code": "MAD",
       "city": "Madrid",
       "region": "europe",
       "price": 61,
-      "threshold": 61,
-      "baseline": 101,
+      "threshold": 62,
+      "baseline": 103,
       "deal": true,
       "nights": 4,
       "departure": "2027-02-12T15:45:00+01:00",
@@ -65,42 +34,12 @@
       "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
     },
     {
-      "code": "MIL",
-      "city": "Milan",
-      "region": "europe",
-      "price": 36,
-      "threshold": 36,
-      "baseline": 60,
-      "deal": true,
-      "nights": 5,
-      "departure": "2027-01-21T08:35:00+01:00",
-      "return": "2027-01-26T22:05:00+01:00",
-      "dates": "Jan 21 - Jan 26",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "MIL",
-          null
-        ],
-        [
-          "FR",
-          "MIL",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2101MIL26011"
-    },
-    {
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
       "price": 53,
-      "threshold": 60,
-      "baseline": 100,
+      "threshold": 58,
+      "baseline": 97,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T17:30:00+01:00",
@@ -129,8 +68,8 @@
       "city": "Dublin",
       "region": "europe",
       "price": 92,
-      "threshold": 96,
-      "baseline": 160,
+      "threshold": 98,
+      "baseline": 164,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-14T06:00:00+01:00",
@@ -158,13 +97,13 @@
       "code": "BER",
       "city": "Berlin",
       "region": "europe",
-      "price": 41,
-      "threshold": 45,
-      "baseline": 75,
+      "price": 42,
+      "threshold": 44,
+      "baseline": 73,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-22T05:45:00+01:00",
-      "return": "2027-01-24T12:50:00+01:00",
+      "return": "2027-01-24T21:55:00+01:00",
       "dates": "Jan 22 - Jan 24",
       "method": "native",
       "seats": null,
@@ -189,8 +128,8 @@
       "city": "Bergen",
       "region": "europe",
       "price": 130,
-      "threshold": 162,
-      "baseline": 270,
+      "threshold": 161,
+      "baseline": 269,
       "deal": true,
       "nights": 3,
       "departure": "2027-03-26T11:50:00+01:00",
