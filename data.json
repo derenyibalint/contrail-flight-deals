@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T19:51:56.678829Z",
+  "checkedAt": "2026-12-28T01:20:14.518706Z",
   "monitoringCount": 28,
   "longHaul": [
     {
@@ -34,36 +34,6 @@
     }
   ],
   "europe": [
-    {
-      "code": "ROM",
-      "city": "Rome",
-      "region": "europe",
-      "price": 37,
-      "threshold": 39,
-      "baseline": 65,
-      "deal": true,
-      "nights": 6,
-      "departure": "2027-01-21T19:00:00+01:00",
-      "return": "2027-01-27T07:50:00+01:00",
-      "dates": "Jan 21 - Jan 27",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "ROM",
-          null
-        ],
-        [
-          "W6",
-          "ROM",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2101ROM27011"
-    },
     {
       "code": "STO",
       "city": "Stockholm",
@@ -129,8 +99,8 @@
       "city": "Bergen",
       "region": "europe",
       "price": 130,
-      "threshold": 152,
-      "baseline": 254,
+      "threshold": 162,
+      "baseline": 270,
       "deal": true,
       "nights": 3,
       "departure": "2027-03-26T11:50:00+01:00",
