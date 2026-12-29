@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T22:41:15.176010Z",
+  "checkedAt": "2026-12-29T07:22:47.024976Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
@@ -38,8 +38,8 @@
       "city": "Stockholm",
       "region": "europe",
       "price": 53,
-      "threshold": 58,
-      "baseline": 97,
+      "threshold": 72,
+      "baseline": 120,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T17:30:00+01:00",
