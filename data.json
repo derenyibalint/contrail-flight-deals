@@ -1,45 +1,15 @@
 {
-  "checkedAt": "2026-12-29T07:22:47.024976Z",
+  "checkedAt": "2026-12-29T17:23:22.018575Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
-    {
-      "code": "MAD",
-      "city": "Madrid",
-      "region": "europe",
-      "price": 61,
-      "threshold": 62,
-      "baseline": 103,
-      "deal": true,
-      "nights": 4,
-      "departure": "2027-02-12T15:45:00+01:00",
-      "return": "2027-02-16T20:00:00+01:00",
-      "dates": "Feb 12 - Feb 16",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "MAD",
-          null
-        ],
-        [
-          "W6",
-          "MAD",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
-    },
     {
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
       "price": 53,
-      "threshold": 72,
-      "baseline": 120,
+      "threshold": 79,
+      "baseline": 132,
       "deal": true,
       "nights": 2,
       "departure": "2027-02-05T17:30:00+01:00",
@@ -64,72 +34,12 @@
       "deep_link": "https://www.aviasales.com/search/BUD0502STO07021"
     },
     {
-      "code": "DUB",
-      "city": "Dublin",
-      "region": "europe",
-      "price": 92,
-      "threshold": 98,
-      "baseline": 164,
-      "deal": true,
-      "nights": 2,
-      "departure": "2027-01-14T06:00:00+01:00",
-      "return": "2027-01-16T08:35:00Z",
-      "dates": "Jan 14 - Jan 16",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "DUB",
-          null
-        ],
-        [
-          "W6",
-          "DUB",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1401DUB16011"
-    },
-    {
-      "code": "BER",
-      "city": "Berlin",
-      "region": "europe",
-      "price": 42,
-      "threshold": 44,
-      "baseline": 73,
-      "deal": true,
-      "nights": 2,
-      "departure": "2027-01-22T05:45:00+01:00",
-      "return": "2027-01-24T21:55:00+01:00",
-      "dates": "Jan 22 - Jan 24",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "FR",
-          "BUD",
-          "BER",
-          null
-        ],
-        [
-          "FR",
-          "BER",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2201BER24011"
-    },
-    {
       "code": "BGO",
       "city": "Bergen",
       "region": "europe",
       "price": 130,
-      "threshold": 161,
-      "baseline": 269,
+      "threshold": 198,
+      "baseline": 330,
       "deal": true,
       "nights": 3,
       "departure": "2027-03-26T11:50:00+01:00",
