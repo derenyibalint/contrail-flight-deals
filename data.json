@@ -1,8 +1,38 @@
 {
-  "checkedAt": "2026-12-30T20:52:29.699798Z",
+  "checkedAt": "2026-12-30T23:45:16.855867Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
+    {
+      "code": "MAD",
+      "city": "Madrid",
+      "region": "europe",
+      "price": 61,
+      "threshold": 64,
+      "baseline": 106,
+      "deal": true,
+      "nights": 4,
+      "departure": "2027-02-12T15:45:00+01:00",
+      "return": "2027-02-16T20:00:00+01:00",
+      "dates": "Feb 12 - Feb 16",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "MAD",
+          null
+        ],
+        [
+          "W6",
+          "MAD",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
+    },
     {
       "code": "STO",
       "city": "Stockholm",
@@ -64,34 +94,34 @@
       "deep_link": "https://www.aviasales.com/search/BUD2201OSL24011"
     },
     {
-      "code": "BGO",
-      "city": "Bergen",
+      "code": "BER",
+      "city": "Berlin",
       "region": "europe",
-      "price": 130,
-      "threshold": 143,
-      "baseline": 238,
+      "price": 38,
+      "threshold": 41,
+      "baseline": 69,
       "deal": true,
-      "nights": 3,
-      "departure": "2027-03-26T11:50:00+01:00",
-      "return": "2027-03-29T14:40:00+02:00",
-      "dates": "Mar 26 - Mar 29",
+      "nights": 5,
+      "departure": "2027-02-01T07:00:00+01:00",
+      "return": "2027-02-06T22:00:00+01:00",
+      "dates": "Feb 1 - Feb 6",
       "method": "native",
       "seats": null,
       "legs": [
         [
           "W6",
           "BUD",
-          "BGO",
+          "BER",
           null
         ],
         [
           "W6",
-          "BGO",
+          "BER",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2603BGO29031"
+      "deep_link": "https://www.aviasales.com/search/BUD0102BER06021"
     }
   ]
 }
