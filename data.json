@@ -1,45 +1,15 @@
 {
-  "checkedAt": "2026-12-30T06:47:55.247231Z",
+  "checkedAt": "2026-12-30T20:52:29.699798Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
-    {
-      "code": "MAD",
-      "city": "Madrid",
-      "region": "europe",
-      "price": 61,
-      "threshold": 62,
-      "baseline": 103,
-      "deal": true,
-      "nights": 4,
-      "departure": "2027-02-12T15:45:00+01:00",
-      "return": "2027-02-16T20:00:00+01:00",
-      "dates": "Feb 12 - Feb 16",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "MAD",
-          null
-        ],
-        [
-          "W6",
-          "MAD",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
-    },
     {
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
       "price": 46,
-      "threshold": 65,
-      "baseline": 108,
+      "threshold": 68,
+      "baseline": 114,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-22T17:30:00+01:00",
@@ -64,42 +34,42 @@
       "deep_link": "https://www.aviasales.com/search/BUD2201STO24011"
     },
     {
-      "code": "IST",
-      "city": "Istanbul",
+      "code": "OSL",
+      "city": "Oslo",
       "region": "europe",
-      "price": 65,
-      "threshold": 65,
-      "baseline": 108,
+      "price": 48,
+      "threshold": 55,
+      "baseline": 91,
       "deal": true,
-      "nights": 5,
-      "departure": "2027-02-08T05:00:00+01:00",
-      "return": "2027-02-13T23:10:00+03:00",
-      "dates": "Feb 8 - Feb 13",
+      "nights": 2,
+      "departure": "2027-01-22T18:20:00+01:00",
+      "return": "2027-01-24T10:25:00+01:00",
+      "dates": "Jan 22 - Jan 24",
       "method": "native",
       "seats": null,
       "legs": [
         [
           "W6",
           "BUD",
-          "IST",
+          "OSL",
           null
         ],
         [
           "W6",
-          "IST",
+          "OSL",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD0802IST13021"
+      "deep_link": "https://www.aviasales.com/search/BUD2201OSL24011"
     },
     {
       "code": "BGO",
       "city": "Bergen",
       "region": "europe",
       "price": 130,
-      "threshold": 144,
-      "baseline": 240,
+      "threshold": 143,
+      "baseline": 238,
       "deal": true,
       "nights": 3,
       "departure": "2027-03-26T11:50:00+01:00",
