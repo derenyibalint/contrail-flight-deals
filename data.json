@@ -1,50 +1,50 @@
 {
-  "checkedAt": "2026-12-31T06:47:33.119114Z",
+  "checkedAt": "2026-12-31T17:19:49.331715Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
     {
-      "code": "MAD",
-      "city": "Madrid",
+      "code": "CPH",
+      "city": "Copenhagen",
       "region": "europe",
-      "price": 61,
-      "threshold": 64,
-      "baseline": 106,
+      "price": 44,
+      "threshold": 44,
+      "baseline": 74,
       "deal": true,
-      "nights": 4,
-      "departure": "2027-02-12T15:45:00+01:00",
-      "return": "2027-02-16T20:00:00+01:00",
-      "dates": "Feb 12 - Feb 16",
+      "nights": 3,
+      "departure": "2027-02-08T06:30:00+01:00",
+      "return": "2027-02-11T09:05:00+01:00",
+      "dates": "Feb 8 - Feb 11",
       "method": "native",
       "seats": null,
       "legs": [
         [
           "W6",
           "BUD",
-          "MAD",
+          "CPH",
           null
         ],
         [
           "W6",
-          "MAD",
+          "CPH",
           "BUD",
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD1202MAD16021"
+      "deep_link": "https://www.aviasales.com/search/BUD0802CPH11021"
     },
     {
       "code": "STO",
       "city": "Stockholm",
       "region": "europe",
-      "price": 46,
-      "threshold": 69,
-      "baseline": 114,
+      "price": 45,
+      "threshold": 67,
+      "baseline": 112,
       "deal": true,
       "nights": 2,
-      "departure": "2027-01-22T17:30:00+01:00",
-      "return": "2027-01-24T20:45:00+01:00",
-      "dates": "Jan 22 - Jan 24",
+      "departure": "2027-02-26T17:30:00+01:00",
+      "return": "2027-02-28T20:45:00+01:00",
+      "dates": "Feb 26 - Feb 28",
       "method": "native",
       "seats": null,
       "legs": [
@@ -61,7 +61,7 @@
           null
         ]
       ],
-      "deep_link": "https://www.aviasales.com/search/BUD2201STO24011"
+      "deep_link": "https://www.aviasales.com/search/BUD2602STO28021"
     },
     {
       "code": "OSL",
@@ -98,8 +98,8 @@
       "city": "Berlin",
       "region": "europe",
       "price": 38,
-      "threshold": 41,
-      "baseline": 68,
+      "threshold": 39,
+      "baseline": 65,
       "deal": true,
       "nights": 5,
       "departure": "2027-02-01T07:00:00+01:00",
