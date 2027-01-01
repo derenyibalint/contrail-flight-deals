@@ -1,45 +1,15 @@
 {
-  "checkedAt": "2026-12-31T23:42:49.371983Z",
+  "checkedAt": "2027-01-01T07:13:06.124442Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
-    {
-      "code": "STO",
-      "city": "Stockholm",
-      "region": "europe",
-      "price": 46,
-      "threshold": 67,
-      "baseline": 112,
-      "deal": true,
-      "nights": 2,
-      "departure": "2027-01-22T17:30:00+01:00",
-      "return": "2027-01-24T20:45:00+01:00",
-      "dates": "Jan 22 - Jan 24",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "STO",
-          null
-        ],
-        [
-          "W6",
-          "STO",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD2201STO24011"
-    },
     {
       "code": "OSL",
       "city": "Oslo",
       "region": "europe",
       "price": 48,
-      "threshold": 55,
-      "baseline": 91,
+      "threshold": 53,
+      "baseline": 88,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-22T18:20:00+01:00",
@@ -62,66 +32,6 @@
         ]
       ],
       "deep_link": "https://www.aviasales.com/search/BUD2201OSL24011"
-    },
-    {
-      "code": "BER",
-      "city": "Berlin",
-      "region": "europe",
-      "price": 38,
-      "threshold": 39,
-      "baseline": 64,
-      "deal": true,
-      "nights": 5,
-      "departure": "2027-02-01T07:00:00+01:00",
-      "return": "2027-02-06T22:00:00+01:00",
-      "dates": "Feb 1 - Feb 6",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "BER",
-          null
-        ],
-        [
-          "W6",
-          "BER",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD0102BER06021"
-    },
-    {
-      "code": "IST",
-      "city": "Istanbul",
-      "region": "europe",
-      "price": 65,
-      "threshold": 65,
-      "baseline": 108,
-      "deal": true,
-      "nights": 5,
-      "departure": "2027-02-08T05:00:00+01:00",
-      "return": "2027-02-13T23:10:00+03:00",
-      "dates": "Feb 8 - Feb 13",
-      "method": "native",
-      "seats": null,
-      "legs": [
-        [
-          "W6",
-          "BUD",
-          "IST",
-          null
-        ],
-        [
-          "W6",
-          "IST",
-          "BUD",
-          null
-        ]
-      ],
-      "deep_link": "https://www.aviasales.com/search/BUD0802IST13021"
     }
   ]
 }
