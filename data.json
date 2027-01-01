@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T17:34:59.153986Z",
+  "checkedAt": "2027-01-01T23:50:18.177543Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
@@ -8,8 +8,8 @@
       "city": "Oslo",
       "region": "europe",
       "price": 48,
-      "threshold": 52,
-      "baseline": 86,
+      "threshold": 50,
+      "baseline": 84,
       "deal": true,
       "nights": 2,
       "departure": "2027-01-22T18:20:00+01:00",
