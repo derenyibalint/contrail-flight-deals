@@ -1,8 +1,38 @@
 {
-  "checkedAt": "2027-01-01T23:50:18.177543Z",
+  "checkedAt": "2027-01-02T06:44:00.394182Z",
   "monitoringCount": 28,
   "longHaul": [],
   "europe": [
+    {
+      "code": "STO",
+      "city": "Stockholm",
+      "region": "europe",
+      "price": 46,
+      "threshold": 46,
+      "baseline": 76,
+      "deal": true,
+      "nights": 2,
+      "departure": "2027-01-22T17:30:00+01:00",
+      "return": "2027-01-24T20:45:00+01:00",
+      "dates": "Jan 22 - Jan 24",
+      "method": "native",
+      "seats": null,
+      "legs": [
+        [
+          "W6",
+          "BUD",
+          "STO",
+          null
+        ],
+        [
+          "W6",
+          "STO",
+          "BUD",
+          null
+        ]
+      ],
+      "deep_link": "https://www.aviasales.com/search/BUD2201STO24011"
+    },
     {
       "code": "OSL",
       "city": "Oslo",
